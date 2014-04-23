@@ -19,7 +19,7 @@ props.put(PersistenceUnitProperties.DDL_GENERATION, "create-tables");
 
 In the example above, we have already created a database called visminer. From second to the fifth lines we have respectively JDBC specification, database URL, database user and database password. The last line will make the tables be created automatically, if the tables already exists nothing is going to happen.
 
-**Step 3**: Create a VisMiner object like this
+**Step 3**: Create a VisMiner object like this:
 
 VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository");
 
