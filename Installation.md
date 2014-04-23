@@ -10,23 +10,23 @@ This tutorial will teach you how to install visminer in simple steps.
 
 **Step 2:** You need to configure the database. First create a Map<String, String> and put as key the constants of PersistenceUnitProperties class. We use JPA and EclipseLink implementation, so we decided work like this for offer more freedom about database configuration. The configurations values and their supported values can be found in [https://www.eclipse.org/eclipselink/api/2.0/org/eclipse/persistence/config/PersistenceUnitProperties.html](https://www.eclipse.org/eclipselink/api/2.0/org/eclipse/persistence/config/PersistenceUnitProperties.html). Below an example how to configure.
  
-`Map<String, String> props = new HashMap<String, String>();
+Map<String, String> props = new HashMap<String, String>();
 props.put(PersistenceUnitProperties.JDBC_DRIVER, "com.mysql.jdbc.Driver");
 props.put(PersistenceUnitProperties.JDBC_URL, "jdbc:mysql://localhost/visminer");
 props.put(PersistenceUnitProperties.JDBC_USER, "root");
 props.put(PersistenceUnitProperties.JDBC_PASSWORD, "1234");
-props.put(PersistenceUnitProperties.DDL_GENERATION, "create-tables");`
+props.put(PersistenceUnitProperties.DDL_GENERATION, "create-tables");
 
 In the example above, we have already created a database called visminer. From second to the fifth lines we have respectively JDBC specification, database URL, database user and database password. The last line will make the tables be created automatically, if the tables already exists nothing is going to happen.
 
 **Step 3:** Create a VisMiner object like this:
 
-`VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository");`
+VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository");
 
 Now your repository will be analyzed and the informations saved in database. This object will give to you a lot of informations about your repository, for example:
 
-`System.out.println("My repository is " + visMiner.getRepository().getName());`
-`for(Committer c : visMiner.getCommitters())`
-`   System.out.println("Hi my name is "+c.getName());`
+System.out.println("My repository is " + visMiner.getRepository().getName());<br/>
+for(Committer c : visMiner.getCommitters())<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("Hi my name is "+c.getName());
 
 Check the [documentation](#) for more informations.
