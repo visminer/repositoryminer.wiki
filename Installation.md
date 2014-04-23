@@ -25,10 +25,8 @@ In the example above, we have already created a database called visminer. From s
 
 Now your repository will be analyzed and the informations saved in database. This object will give to you a lot of informations about your repository, for example:
 
-`System.out.println("My repository is " + visMiner.getRepository().getName());
-
-for(Committer c : visMiner.getCommitters()){
-     System.out.println("Hi my name is "+c.getName());
-}`
+`System.out.println("My repository is " + visMiner.getRepository().getName());`
+`for(Committer c : visMiner.getCommitters())`
+`   System.out.println("Hi my name is "+c.getName());`
 
 Check the [documentation](#) for more informations.
