@@ -21,7 +21,7 @@ In the example above, we have already created a database called visminer. From s
 
 **Step 3:** Create a VisMiner object like this:
 
-VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository");
+VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository", ownerRepository, nameRepository);
 
 Now your repository will be analyzed and the informations saved in database. This object will give to you a lot of informations about your repository, for example:
 
