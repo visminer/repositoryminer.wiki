@@ -28,7 +28,7 @@ In the example above, we have already created a database called visminer. From s
 
 VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository", ownerRepository, nameRepository);
 
-Now your repository will be analyzed and the informations saved in database. This object will give to you a lot of informations about your repository, for example:
+Now your repository will be analyzed and the data saved in your local database. This object will give to you a lot of information about your repository, for example:
 
 System.out.println("My repository is " + visMiner.getRepository().getName());<br/>
 for(Committer c : visMiner.getCommitters())<br/>
