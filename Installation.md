@@ -34,4 +34,4 @@ System.out.println("My repository is " + visMiner.getRepository().getName());<br
 for(Committer c : visMiner.getCommitters())<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;System.out.println("Hi my name is "+c.getName());
 
-Check the [documentation](#) for more informations.
+Check the [documentation](#) for more information.
