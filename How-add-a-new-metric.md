@@ -27,31 +27,37 @@ This method is used to return a little description about your metric.
 ### **3º STEP**
 It's time to implement our metric. Create a new class that implement the interface IMetric, is recommended to put your class in the package org.visminer.metric. Let's implement our fan in metric.
 
-(({public class FAN_IN_Metric implements IMetric{}))
-    (({private int fanInTotal = 0;// this propriety was create by me to accumulate fan in of all classes}))
+<pre>
+<code>
+public class FAN_IN_Metric implements IMetric{
+    private int fanInTotal = 0;// this propriety was create by me to accumulate fan in of all classes
 
-    (({public Metrics getId(){}))
-        (({return Metrics.FAN_IN;//return the constant created in the first step}))
-    (({}}))
+    public Metrics getId(){
+        return Metrics.FAN_IN;//return the constant created in the first step
+    }
 
-    (({public int getAccumulatedValue(){}))
-        (({return fanInTotal; /*It's useful to accumulate the metrics value of your classes,}))
-        (({for example the LOC of all classes in your project*/}))
-    (({}}))
+    public int getAccumulatedValue(){
+        return fanInTotal; /*It's useful to accumulate the metrics value of your classes,
+        for example the LOC of all classes in your project*/
+    }
 
-    (({public int calculate(DetailAST ast){}))
-       (({int fanIn = 0;}))
-       (({/*my logic to calculate fan in metric using an AST created using a class and put the value in }))
-       (({variable fanIn*/}))
-       (({fanInTotal += fanIn;}))
-       (({return fanIn; //return the value caculated above}))
-    (({}}))
-(({}}))
+    public int calculate(DetailAST ast){
+       int fanIn = 0;
+       /*my logic to calculate fan in metric using an AST created using a class and put the value in
+       variable fanIn*/
+       fanInTotal += fanIn;
+       return fanIn; //return the value caculated above
+    }
+}
+</pre>
+</code>
 
 ### **4º STEP**
 Finally the last step. Now you will need register your class, find the class SupportedMetrics in the package org.visminer.metric. Look the example:
 
-`public class SupportedMetrics {
+<pre>
+<code>
+public class SupportedMetrics {
 	public static List<IMetric> codeMetrics(){
              List<IMetric> metrics = new ArrayList<IMetric>();
              //others metrics
@@ -64,6 +70,8 @@ Finally the last step. Now you will need register your class, find the class Sup
              metrics.add(new FAN_IN_Metric());//my new netric
              return metrics;
       }
-}`
+}
+</pre>
+</code>
 
 In the method `codeMetrics()` we have metrics that will be calculated class by class and saved automatically in database. In method `projectMetrics()` we have metrics that will be calculated for all classes in project and the result saved in database. Don't worry if you only put your class in `codeMetrics` or `projectMetrics`, the main difference between then is that the first is going to be calculated and saved in database nth times, portraying the state of each class, and the second will be calculated nth times and the result of each calculation is going to be accumulated, so this accumulation will be saved only one time.
