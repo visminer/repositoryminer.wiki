@@ -1,6 +1,6 @@
 This tutorial will show you how add a new metric in Visminer. Let's start.
 
-**### 1º STEP**
+### **1º STEP**
 Find the enum Metric, it's in the package org.visminer.constants. First create a new constant, for example:
 
 `MY_NEW_METRIC(ID)`
@@ -9,15 +9,18 @@ MY_NEW_METRIC represents the acronym of your metric like LOC(Lines of Code) and 
 
 `FAN_IN(6)`
 
-**### 2º STEP**
+### **2º STEP**
 In the enum Metric find the method `public String getDescription()` then add return text of your metric in the switch. For example:
 
-`public String getDescription(){
+<pre>
+<code>public String getDescription(){
     switch(this){
     //others metrics are here;
     case FAN_IN: return "FAN IN"; //this is my new metric;
     }
-}`
+}
+</code>
+</pre>
 
 This method is used to return a little description about your metric.
 
