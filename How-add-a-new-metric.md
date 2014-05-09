@@ -1,6 +1,6 @@
 This tutorial will show you how add a new metric in Visminer. Let's start.
 
-=== 1º STEP 
+<h3>1º STEP</h3>
 Find the enum Metric, it's in the package org.visminer.constants. First create a new constant, for example:
 
 (({MY_NEW_METRIC(ID)}))
