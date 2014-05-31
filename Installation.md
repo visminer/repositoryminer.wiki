@@ -32,7 +32,7 @@ In the example above, we have already created a database called visminer. From s
 //ownerRepository = "login of the owner of a specified repository GitHub";
 //nameRepository = "name of this specified repository"; 
 
-VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository", ownerRepository, nameRepository);
+VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository/.git", ownerRepository, nameRepository);
 ````
 
 Now your repository will be analyzed and the data saved in your local database. This object will give to you a lot of information about your repository, for example:
