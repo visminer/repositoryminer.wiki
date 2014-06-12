@@ -29,11 +29,23 @@ In the example above, we have already created a database called visminer. From s
 **Step 3:** Create a VisMiner object like this:
 
 ````java
-//ownerRepository = "login of the owner of a specified repository GitHub";
-//nameRepository = "name of this specified repository"; 
-
-VisMiner visMiner = new VisMiner(props, "put here the path to your local git repository/.git", ownerRepository, nameRepository);
+Map<Integer, String> api_cfg_local = new HashMap<Integer, String>(3);
+api_cfg_local.put(VisMiner.LOCAL_REPOSITORY_PATH,"/path to git repository/.git");
+api_cfg_local.put(VisMiner.LOCAL_REPOSITORY_NAME, "repository name");
+api_cfg_local.put(VisMiner.LOCAL_REPOSITORY_OWNER, "repository owner");
+/*
+* These isn't obligatory, all parameters of "api_cfg_remote" could be set how null or could be don't set.
+*/
+Map<Integer, Object> api_cfg_remote = new HashMap<Integer, Object>(3);
+api_cfg_remote.put(VisMiner.REMOTE_REPOSITORY_LOGIN, "remote repository user");
+api_cfg_remote.put(VisMiner.REMOTE_REPOSITORY_PASSWORD, "remote repository password");
+/*
+* Object that implements the interface Connection, this object is some remote repository that works with git.
+*/
+api_cfg_remote.put(VisMiner.REMOTE_REPOSITORY_GIT, new GitHub());		
+VisMiner visMiner = new VisMiner(props, api_cfg_local, api_cfg_remote);
 ````
+Observation: repository name and repository owner are used like unique key to identify a repository, so the same repository with name and owner different will be considered other repository in visminer database.
 
 Now your repository will be analyzed and the data saved in your local database. This object will give to you a lot of information about your repository, for example:
 
