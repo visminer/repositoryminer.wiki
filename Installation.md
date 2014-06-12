@@ -44,3 +44,25 @@ for(Committer c : visMiner.getCommitters())
    System.out.println("Hi my name is "+c.getName());
 ````
 Check the [documentation](#) for more information.
+
+### Troubleshoot
+
+If you have problem executing visminer verify if git is integrated with your system command line interface(CLI). To verify this acess the CLI and type "git", you must see something like this
+
+![CLI screen](http://blog.caelum.com.br/wp-content/uploads/2012/01/instalacao-linux-2.png)
+
+If a screen like above don't appear means that git is not integrated with CLI, check how to integrate for each operating system.
+
+**Windows**
+
+Install git normally, but in the "Adjusting your PATH environment" screen select the second optiong, see the image below
+
+![git installation in windows](http://wiki.team-mediaportal.com/@api/deki/files/3808/=Git_Setup_-_Run_from_Windows_Command_Prompt.PNG)
+
+**MacOS**
+
+In MacOS just let the default installation configurations.
+
+**Linux**
+
+Check how to procced to your distribution, for example in Ubuntu use the command _sudo apt-get install git_. 
