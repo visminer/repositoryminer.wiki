@@ -34,13 +34,18 @@ api_cfg_local.put(VisMiner.LOCAL_REPOSITORY_PATH,"/path to git repository/.git")
 api_cfg_local.put(VisMiner.LOCAL_REPOSITORY_NAME, "repository name");
 api_cfg_local.put(VisMiner.LOCAL_REPOSITORY_OWNER, "repository owner");
 /*
-* To Work with GitHub Milestones and issues you need to setup the "api_cfg_remote" parameters. However, this is optional. So, the next parameters are not mandatory. All parameters of "api_cfg_remote" can be set to null or just let they unset.
+* To Work with GitHub Milestones and issues 
+* you need to setup the "api_cfg_remote" parameters. 
+* However, this is optional. So, the next parameters are not mandatory. 
+* All parameters of "api_cfg_remote" can be set to null 
+* or just let they unset.
 */
 Map<Integer, Object> api_cfg_remote = new HashMap<Integer, Object>(3);
 api_cfg_remote.put(VisMiner.REMOTE_REPOSITORY_LOGIN, "remote repository user");
 api_cfg_remote.put(VisMiner.REMOTE_REPOSITORY_PASSWORD, "remote repository password");
 /*
-* Object that implements the GitHub interface Connection. This object is some GitHub remote repository.
+* Object that implements the GitHub interface Connection. 
+* This object is some GitHub remote repository.
 */
 api_cfg_remote.put(VisMiner.REMOTE_REPOSITORY_GIT, new GitHub());		
 VisMiner visMiner = new VisMiner(props, api_cfg_local, api_cfg_remote);
