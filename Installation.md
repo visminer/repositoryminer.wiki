@@ -38,7 +38,7 @@ api_cfg_local.put(VisMiner.LOCAL_REPOSITORY_OWNER, "repository owner");
 * you need to setup the "api_cfg_remote" parameters. 
 * However, this is optional. So, the next parameters are not mandatory. 
 * All parameters of "api_cfg_remote" can be set to null 
-* or just let they unset.
+* or just let them unset.
 */
 Map<Integer, Object> api_cfg_remote = new HashMap<Integer, Object>(3);
 api_cfg_remote.put(VisMiner.REMOTE_REPOSITORY_LOGIN, "remote repository user");
