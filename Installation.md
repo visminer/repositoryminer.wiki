@@ -78,8 +78,13 @@ Install git normally, but in the "Adjusting your PATH environment" screen select
 
 **MacOS**
 
-In MacOS just let the default installation configurations.
+You can install git normally. After install git download git in the official site [Click here to download](http://git-scm.com/downloads)(you will need download it if you installed git by homebrew). Open the package and you see this.
+
+![git package](http://ykyuen.files.wordpress.com/2011/06/mac_install_git_osx_1.png)
+
+Copy the file "setup git PATH for non-terminal programs.sh" to another place, for example "home" folder and execute this command `sudo bash /home/setup git PATH for non-terminal programs.sh` and logoff.
+For last, install the XCode[Click here to download](https://itunes.apple.com/br/app/xcode/id497799835?mt=12), after this logof again. 
 
 **Linux**
 
-Check how to proceed to your distribution, for example in Ubuntu use the command _sudo apt-get install git_. 
+In Linux platform we didn't find any problem, so just install git on your Linux distribution normally. 
