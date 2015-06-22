@@ -13,7 +13,8 @@ Create a class that implement the interface IMetric, for organization put your m
 	uid = MetricUid.EXAMPLE		
 )
 public class ExampleMetric implements IMetric {
-	public void calculate(Map<File, Object> filesMap, List<Commit> commits, MetricPersistance persistence) {
+	public void calculate(Map<File, Object> filesMap, List<Commit> commits,
+MetricPersistancepersistence) {
 		// put your metric calculation code here
 	}
 }
