@@ -2,7 +2,7 @@ If you want to report any bug or make feature request, please, feel free to crea
 
 ## Project License: MIT License
 
-Whatever content you contribute will be under the project license.
+Whatever content you contribute will be under the project license(see [http://opensource.org/licenses/MIT](http://opensource.org/licenses/MIT)).
 
 ## How submit a pull request
 
