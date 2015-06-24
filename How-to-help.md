@@ -10,7 +10,7 @@ Whatever content you contribute will be under the project license(see [http://op
 
 **2.** For the repository (see [https://help.github.com/articles/fork-a-repo/](https://help.github.com/articles/fork-a-repo/))
 
-**3.** Create a new branch from master. Add your change with a test.
+**3.** Create a new branch from master. Add your change with test and documentation.
 
 **4.** Push to your fork and submit a pull request.
 
