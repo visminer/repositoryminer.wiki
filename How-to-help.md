@@ -8,7 +8,7 @@ Whatever content you contribute will be under the project license(see [http://op
 
 **1.** You need to have Java JDK(at least 1.6) and Maven. If you want to run check [Prerequisites](https://github.com/visminer/Visminer/wiki/Prerequisites).
 
-**2.** For the repository (see [https://help.github.com/articles/fork-a-repo/](https://help.github.com/articles/fork-a-repo/))
+**2.** Fork the repository (see [https://help.github.com/articles/fork-a-repo/](https://help.github.com/articles/fork-a-repo/))
 
 **3.** Create a new branch from master. Add your change with test and documentation.
 
