@@ -53,6 +53,10 @@ Create a new java class and use the code below:
 10 }
 ```
 
+Fields like driver and password are self explained, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
+
+The method `visminer.setDBConfig` should be called one time when your application is running, VisMiner will maintain in memory the information and will manage database connections.
+
 ### How analyze a repository
 
 Create Java class and use the code below:
@@ -77,6 +81,8 @@ Create Java class and use the code below:
 17 }
 ```
 
+the analysis consists in extract informations about repository, like committers and their commits, commited files in each commit and other various informations.
+
 Between lines 5 and 11 we are setting the repository information. All the lines are very clear, but let's look some points. In line 11 we tell what is the revision control system and in line 10 we set the web-based repository hosting service. The lines 9 and 10 are optional.
 
 In line 13 and 14 we configure which metrics we want to calculate. And in line 16 we start the repository analysis, if you want analyze the repository without calculating any metric just pass the second parameter of `visminer.persistRepository` as `null`.
@@ -91,8 +97,63 @@ Create a java class and use the code below:
 3    visminer.setDBConfig("config.properties");
 4		
 5    List<MetricUid> metrics = new ArrayList<MetricUid>();
-6    metrics.add(MetricUid.LOC);
+6    metrics.add(MetricUid.EXAMPLE);
 7	
-8    visminer.refreshRepository("/home/felipe/git/Visminer", metrics);
+8    visminer.refreshRepository("/home/user/git/Visminer", metrics);
 9 }
 ```
+
+The first parameter of `visminer.refreshRepository` is the path of the repository.
+
+If you want reanalyze the repository without calculating any metric just pass the second parameter of `visminer.refreshRepository` as `null`.
+
+The reanalysis is incremental, in other words, the VisMiner will only verify what is new(commits, committers and others) and add these new informations in database.
+
+About the metrics, the metrics passed as parameter will be only calculated for the new commits, so, make sure that metrics are metrics already calculated.
+
+### How recalculate metrics
+
+Create a java class and use the code below.
+
+```java
+1 public static void main(String[] args) {
+2     VisMiner visminer = new VisMiner();
+3     visminer.setDBConfig("config.properties");
+4		
+5     List<MetricUid> metrics = new ArrayList<MetricUid>();
+6     metrics.add(MetricUid.LOC);
+7		
+8     visminer.calculateMetrics("/home/felipe/git/Visminer", metrics);
+9 }
+```
+
+Suppose you want calculate a new metric does not calculated before or just recalculate a metric. You need to use the code above, the repository will not be analyzed again, this function will save or update the values of metrics passed as parameter in database.
+
+### How synchronize with remote repository
+
+Create a java class and use the code below
+
+```java
+1 public static void main(String[] args) {
+2     VisMiner visminer = new VisMiner();
+3     visminer.setDBConfig("config.properties");
+4     visminer.connectWithWebRepository("user", "password", "/home/user/git/Visminer");
+5 }
+```
+
+The method `visminer.connectWithWebRepository` will connect with the remote repository trailer the repository and extract informations about issues and milestones.
+
+### How retrieve the data
+
+Create a java class and use the code below.
+
+```java
+1 public static void main(String[] args) {
+2     VisMiner visminer = new VisMiner();
+3     visminer.setDBConfig("config.properties");
+4     VisMinerRetriever retriever = new VisMinerRetriever();
+5     Repository repository = retriever.findRepository("/home/user/git/Visminer");
+6 }
+```
+
+The class `VisMinerRetriever` is responsible for give you the informations processed by VisMiner. In this example in line 5, we are getting the repository analyzed before by VisMiner, the `repository` object going to permit you navigate through the repository and access its data. Check the javadoc to see the others methods.
