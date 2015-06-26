@@ -1,13 +1,13 @@
 ## Files not loaded
 
-The VisMiner not going to analyze some files, the main reason is because these files are too heavy and not contribute for metrics calculation. The files will not be loaded are:
+The VisMiner not going to analyze some files, the main reason is because these files are too heavy and not contribute for metrics calculation. The files with these extensions will not be loaded:
 
-*jar
-*mwb
-*bak
-*jpg
-*jpeg
-*png
+* jar
+* mwb
+* bak
+* jpg
+* jpeg
+* png
 		
 ## Database configuration
 
