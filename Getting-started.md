@@ -5,11 +5,13 @@ Select one option to use VisMiner:
 
 ### Preparations
 
-Create a Java project and include VisMiner as dependency. See [Prerequisites](https://github.com/visminer/Visminer/wiki/Prerequisites) to check if you have the necessary.
+* See [Prerequisites](https://github.com/visminer/Visminer/wiki/Prerequisites) to check if you have the necessary.
+* Create a Java project and include VisMiner as dependency.
+* Create a database, in the example we use a database called "visminer".
 
 ### How configure database access
 
-In this example we will configure a MySQL database access.
+In this example we will configure a MySQL database access. Check the respective values of fields `driver` and `url` of others databases.
 
 **1º Option: Using .properties file**
 
@@ -55,7 +57,7 @@ Create a new java class and use the code below:
 
 Fields like driver and password are self explained, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
 
-The method `visminer.setDBConfig` should be called one time when your application is running, VisMiner will maintain in memory the information and will manage database connections.
+The method `visminer.setDBConfig` should be called just one time when your application is running, VisMiner will maintain in memory the information and will manage database connections.
 
 ### How analyze a repository
 
