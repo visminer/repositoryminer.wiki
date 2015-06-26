@@ -64,7 +64,7 @@ Let's understand how metric calculation works. The VisMiner will calculate your 
 
 The first parameter is a map with the pair file and object(see javadoc: br.edu.ufba.visminer.model.bean). This object can be:
 
-* **null :**  Null is setted when the VisMiner doesn't access file data.
+* **null :**  Null is setted when the VisMiner doesn't access file data(see "Files not loaded" in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous)).
 * **byte[] :** An array with file bytes is setted when the file doesn't have the extension of a source code file.
 * **JavaAST :** An object representing the AST(Abstract Syntax Tree) of source code is setted when the file has extension of source code file. In this moment VisMiner only supports Java, so only .java files will have their AST created.
 
