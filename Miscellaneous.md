@@ -22,8 +22,8 @@ jdbc.tables.generation = DBConfig.setGeneration()
 jdbc.logging = DBConfig.setLogging()
 ```
 
-`jdbc.driver, jdbc.user, jdbc.password, jdbc.url` these fields rescpectivily represents the jdbc driver class, database user, database password and database url.
+`jdbc.driver, jdbc.user, jdbc.password, jdbc.url` these fields respectively represents the jdbc driver class, database user, database password and database url.
 
-The `jdbc.tables.generation` field represents the ddl(database definition lenguage) generation strategy, see [DDL generation strategies](http://www.eclipse.org/eclipselink/documentation/2.4/jpa/extensions/p_ddl_generation.htm) for more informations.
+The `jdbc.tables.generation` field represents the ddl(database definition language) generation strategy, see [DDL generation strategies](http://www.eclipse.org/eclipselink/documentation/2.4/jpa/extensions/p_ddl_generation.htm) for more informations.
 
 The `jdbc.tables.logging` field represents the log level, see [Log levels](https://wiki.eclipse.org/EclipseLink/Examples/JPA/Logging#Log_Levels) for more informations.
