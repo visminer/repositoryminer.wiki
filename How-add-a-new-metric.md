@@ -43,11 +43,11 @@ See below the explanation of each property:
 * **description :** This is the description of your metric.
 * **name :** This is the name of your metric.
 * **type :** This is the type of your metric. The types are in MetricType enum.
-* **uid :** This is the unique identifier of yor metric, this identifier is keep in MetricUid enum like explained above.
+* **uid :** This is the unique identifier of yor metric, this identifier is kept in MetricUid enum like explained above.
 
 **3º Step**
 
-Add your metric in the mapping file, the file path is src/main/java/META-INF/metrics.xml. Set your metric as the example below:
+Add your metric in the metrics mapping file, the file path is src/main/java/META-INF/metrics.xml. Set your metric as the example below:
 
 ```
 <metrics>
@@ -70,12 +70,12 @@ The first parameter is a map with the pair file and object(see javadoc: br.edu.u
 
 The map of files will change according the metric type. The metrics type are in MetricType enum. The types could be:
 
-* **SIMPLE** These types of metrics are metrics that don't affect others files, for example, LOC(Lines of code). For metrics types like these the metric calculation will receive only the files modified in the commit, including the files deleted, but their object are null.
+* **SIMPLE** These types of metrics are metrics just affects one file, for example, LOC(Lines of code). For metrics types like these the metric calculation will receive only the files modified in the commit, including the files deleted, but their object are null.
 
-* **COMPLEX** These metrics affects others files, for example, coupling. For metrics like these the metric calculation class will all the files in repository state at certain commit. The file map will reflect the state of the repository in certain commit.
+* **COMPLEX** These metrics affects many files, for example, coupling. For metrics like these the metric calculation class will receive all the files in repository state at certain commit. The file map will reflect the state of the repository in certain commit.
 
 The second parameter is the list of all commits until the commit which are being analyzed, for example, if the VisMiner are analyzing the fifth commit this list will contain five elements, the four last commits and the fifth commit that are being analyzed at moment.
 
-The third parameter is interface to help you to access the database without know the "ugly part". With this interface you can save the software units, acess metrics values saved in database, save matrics values of software units and others.
+The third parameter is interface to help you to access the database without know the "ugly part". With this interface you can save the software units, access metrics values saved in database, save metrics values of software units and others.
 
-It's necessary to save each software entity, even if you do not want to calculate the metrics over it. Keep the software unit hierarchy is important to VisMiner to generate unique ids and maintain data integrity. Don't worry about the metrics saving the same software entity, VisMiner take care of it for you, ensuring that exists only one record in database. Avoid to send all the software units at the same time, as a tree, for example, save one by one, saving first the parents and after the children and so on. For example, if you want save the software unit "class A", you have to save first the software unit "package A", that contains class A and so on.
+It's necessary to save each software entity, even if you do not want to calculate the metrics over it. Keep the software unit hierarchy is important to VisMiner to generate unique ids and maintain data integrity. Don't worry about the metrics saving the same software entity, VisMiner take care of it for you, ensuring that exists only one record in database. Does not send all the software units at the same time, as a tree, for example, save one by one, saving first the parents and after the children and so on. For example, if you want save the software unit "class A", you have to save first the software unit "package A", that contains class A and so on.
