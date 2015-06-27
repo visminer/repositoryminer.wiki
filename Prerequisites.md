@@ -1,5 +1,3 @@
-## Prerequisites
-
 * Java 1.6 or higher.
 * Revision control system.
 * Database management system.
