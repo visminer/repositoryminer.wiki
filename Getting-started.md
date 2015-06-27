@@ -1,6 +1,6 @@
 Select one option to use VisMiner:
 
-* Download the API (download)
+* Download the [API](https://drive.google.com/open?id=0B3ZpukPc9iTVc2QzNVZmRkpyWDg&authuser=0) and the [dependencies](https://drive.google.com/open?id=0B3ZpukPc9iTVWlFzQXpFeV9NS2c&authuser=0)
 * Download the project and include as dependency ([Eclipse tutorial](http://codyburleson.com/2013/05/21/automatically-build-and-include-one-eclipse-project-into-another/))
 
 ### Preparations
