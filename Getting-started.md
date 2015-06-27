@@ -55,9 +55,9 @@ Create a new java class and use the code below:
 10 }
 ```
 
-Fields like driver and password are self explained, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
+Fields like driver and password are self explanatory, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
 
-The method `visminer.setDBConfig` should be called just one time when your application is running, VisMiner will maintain in memory the information and will manage database connections.
+The method `visminer.setDBConfig` should be called just one time when your application is running, VisMiner will maintain in memory the informations and will manage database connections.
 
 ### How analyze a repository
 
@@ -83,13 +83,13 @@ Create Java class and use the code below:
 17 }
 ```
 
-the analysis consists in extract informations about repository, like committers and their commits, commited files in each commit and other various informations.
+The analysis consists in extract informations about repository, like committers and their commits, commited files in each commit and other various informations.
 
 Between lines 5 and 11 we are setting the repository information. All the lines are very clear, but let's look some points. In line 11 we tell what is the revision control system and in line 10 we set the web-based repository hosting service. The lines 9 and 10 are optional.
 
 In line 13 and 14 we configure which metrics we want to calculate. And in line 16 we start the repository analysis, if you want analyze the repository without calculating any metric just pass the second parameter of `visminer.persistRepository` as `null`.
 
-### How to update a repository analysis
+### How to update a analyzed repository
 
 Create a java class and use the code below:
 
@@ -123,7 +123,7 @@ Create a java class and use the code below.
 3     visminer.setDBConfig("config.properties");
 4		
 5     List<MetricUid> metrics = new ArrayList<MetricUid>();
-6     metrics.add(MetricUid.LOC);
+6     metrics.add(MetricUid.EXAMPLE);
 7		
 8     visminer.calculateMetrics("/home/felipe/git/Visminer", metrics);
 9 }
