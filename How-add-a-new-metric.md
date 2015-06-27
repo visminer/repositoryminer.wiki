@@ -1,5 +1,3 @@
-## How add a new metric
-
 **1º Step**
 
 Set the unique identification of your metric. You only need to create a new constant in the enum MetricUid inside the package br.edu.ufba.softvis.visminer.constant. See the example:
