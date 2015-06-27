@@ -1,5 +1,3 @@
-### How to install GIT
-
 If you have problem executing VisMiner, verify if git is integrated with your system command line interface (CLI). To verify this, access the CLI and type "git", you must see something like this
 
 ![CLI screen](http://blog.caelum.com.br/wp-content/uploads/2012/01/instalacao-linux-2.png)
