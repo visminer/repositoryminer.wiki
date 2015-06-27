@@ -1,5 +1,3 @@
-### How add support to a revision control system
-
 It's very simple to add support to another revision control system. First of all you need to implement the interface IRepositorySystem. For better organization put your class in the package br.edu.ufba.softvis.visminer.analyzer.local. Check the javadoc and some commentaries made in the interface to understand how implement.
 
 Second, create a new constant in the enum RepositoryType that represents the revision control system that you are giving support. The enum is located in the package br.edu.ufba.softvis.visminer.constant. Se an example below.
@@ -17,9 +15,9 @@ The last step is add some code in the SupportedRepository class. This class is i
 ```
 public static IRepositorySystem getRepository(String repositoryPath, RepositoryType repositoryType){
     switch(repositoryType){
-        // more code
+        // others
         case GIT : return new GitRepository(repositoryPath);
-	default : return null;
+        default : return null;
     }	
 }
 ```
