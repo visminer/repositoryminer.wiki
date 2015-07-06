@@ -11,7 +11,7 @@ Select one option to use VisMiner:
 
 ### How to configure database access
 
-In this example, we will configure a MySQL database access. Check the respective values of fields `driver` and `url` for others databases.
+In this example, we will configure a MySQL database access. Obs. Check the respective values of `driver` and `url`  fields for others databases.
 
 **1º Option: Using .properties file**
 
@@ -27,7 +27,7 @@ Into your project, create a .properties extension file, and give the name you wa
 7 jdbc.logging=off
 ```
 
-Change the user and password parameters according to your credentials. 
+Change the `user` and `password` fields according to your credentials. 
 
 Create a new java class and use this code:
 
