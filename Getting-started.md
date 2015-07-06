@@ -11,11 +11,11 @@ Select one option to use VisMiner:
 
 ### How to configure database access
 
-In this example we will configure a MySQL database access. Check the respective values of fields `driver` and `url` of others databases.
+In this example, we will configure a MySQL database access. Check the respective values of fields `driver` and `url` for others databases.
 
 **1º Option: Using .properties file**
 
-Into your project create a .properties extension, give the name you want, in this example We will use the file `config.properties`. Check the example below:
+Into your project, create a .properties extension file, give the name you want, in this example We will use the file `config.properties`. Check the example below:
 
 ```properties
 1 #The file name is config.properties
