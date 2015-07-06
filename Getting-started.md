@@ -9,7 +9,7 @@ Select one option to use VisMiner:
 * Create a Java project and include VisMiner as dependency.
 * Create a database, in the example we use a database called "visminer".
 
-### How configure database access
+### How to configure database access
 
 In this example we will configure a MySQL database access. Check the respective values of fields `driver` and `url` of others databases.
 
@@ -113,7 +113,7 @@ The reanalysis is incremental, in other words, the VisMiner will only verify wha
 
 About the metrics, the metrics passed as parameter will be only calculated for the new commits, so, make sure that metrics are metrics already calculated.
 
-### How recalculate metrics
+### How to recalculate the metrics
 
 Create a java class and use the code below.
 
@@ -131,7 +131,7 @@ Create a java class and use the code below.
 
 Suppose you want calculate a new metric does not calculated before or just recalculate a metric. You need to use the code above, the repository will not be analyzed again, this function will save or update the values of metrics passed as parameter in database.
 
-### How synchronize with remote repository
+### How to synchronize with remote repository
 
 Create a java class and use the code below
 
@@ -145,7 +145,7 @@ Create a java class and use the code below
 
 The method `visminer.connectWithWebRepository` will connect with the remote repository trailer the repository and extract informations about issues and milestones.
 
-### How retrieve the data
+### How to retrieve the data
 
 Create a java class and use the code below.
 
