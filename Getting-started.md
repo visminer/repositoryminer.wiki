@@ -15,7 +15,7 @@ In this example, we will configure a MySQL database access. Check the respective
 
 **1º Option: Using .properties file**
 
-Into your project, create a .properties extension file, give the name you want, in this example We will use the file `config.properties`. Check the example below:
+Into your project, create a .properties extension file, and give the name you want. In this example, we use the file `config.properties`. Check the example below:
 
 ```properties
 1 #The file name is config.properties
@@ -26,6 +26,8 @@ Into your project, create a .properties extension file, give the name you want, 
 6 jdbc.tables.generation=drop-and-create-tables
 7 jdbc.logging=off
 ```
+
+Change the user and password parameters according to your credentials. 
 
 Create a new java class and use this code:
 
