@@ -30,4 +30,4 @@
 
 ## Supported revision control systems
 
-* GIT - [How to install to work with VisMiner](https://github.com/visminer/Visminer/wiki/How-to-install-GIT)
+* GIT - [see how to install GIT to work with VisMiner](https://github.com/visminer/Visminer/wiki/How-to-install-GIT)
