@@ -6,5 +6,5 @@ Welcome to the Visminer wiki!
 * [How to add support to a revision control system](https://github.com/visminer/Visminer/wiki/How-add-support-to-a-revision-control-system)
 * [How to help](https://github.com/visminer/Visminer/wiki/How-to-help)
 * [How to install GIT](https://github.com/visminer/Visminer/wiki/How-to-install-GIT)
-[Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous)
+* [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous)
 * [Prerequisites](https://github.com/visminer/Visminer/wiki/Prerequisites)
