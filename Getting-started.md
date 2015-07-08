@@ -63,7 +63,7 @@ Fields like driver and password are self explanatory, but check in [Miscellaneou
 
 The method `visminer.setDBConfig` should be called just one time when your application is running, VisMiner will maintain in memory the informations and will manage database connections.
 
-### How to analyse a repository
+### How to analyze a repository
 
 Create Java class and use the code below:
 
