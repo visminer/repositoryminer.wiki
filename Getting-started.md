@@ -50,16 +50,20 @@ To verify if VisMiner is working properly, run the java class you have created. 
 Create a new java class and use the code below:
 
 ```java
-1 public static void main(String[] args) {
-2     DBConfig dbConfig = new DBConfig();
-3     dbConfig.setDriver("com.mysql.jdbc.Driver");
-4     dbConfig.setUrl("jdbc:mysql://localhost/visminer");
-5     dbConfig.setUser("root");
-6     dbConfig.setPassword("1234");
-7     dbConfig.setGeneration("drop-and-create-tables");
-8     dbConfig.setLogging("off");
-9     visminer.setDBConfig(dbConfig);
-10 }
+1  import br.edu.ufba.softvis.visminer.main.VisMiner;
+2  import br.edu.ufba.softvis.visminer.config.DBConfig;
+3
+4  public static void main(String[] args) {
+5      VisMiner visminer = new VisMiner();
+6      DBConfig dbConfig = new DBConfig();
+7      dbConfig.setDriver("com.mysql.jdbc.Driver");
+8      dbConfig.setUrl("jdbc:mysql://localhost/visminer");
+9      dbConfig.setUser("root");
+10     dbConfig.setPassword("1234");
+11     dbConfig.setGeneration("drop-and-create-tables");
+12     dbConfig.setLogging("off");
+13     visminer.setDBConfig(dbConfig);
+14 }
 ```
 
 Fields like `driver` and `password` are self explanatory, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
