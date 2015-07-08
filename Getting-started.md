@@ -40,7 +40,7 @@ Create a new java class and use this code:
 6 }
 ```
 
-As parameter of `visminer.setDBConfig` we need to pass the path of the properties file we create early.
+As parameter of `visminer.setDBConfig`, we need to pass the path of the properties file we created early.
 
 **2º Option: Using java code**
 
@@ -63,7 +63,7 @@ Fields like driver and password are self explanatory, but check in [Miscellaneou
 
 The method `visminer.setDBConfig` should be called just one time when your application is running, VisMiner will maintain in memory the informations and will manage database connections.
 
-### How analyze a repository
+### How to analyse a repository
 
 Create Java class and use the code below:
 
