@@ -6,8 +6,8 @@ Select one option to use VisMiner:
 ### Set up
 
 * See [Prerequisites](https://github.com/visminer/Visminer/wiki/Prerequisites) to check if you have the necessary.
-* Create a Java project and include all donwload files as dependencies.
-* Create a database. In the example we use a database called "visminer".
+* Create a Java project and include all downloaded files as dependencies.
+* Create a database. In the example, we use a database called "visminer".
 
 ### How to configure database access
 
