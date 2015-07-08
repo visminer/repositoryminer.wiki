@@ -43,6 +43,8 @@ Create a new java class and use this code:
 
 As parameter of `visminer.setDBConfig`, we need to pass the path of the properties file we created early.
 
+To verify if VisMiner is working properly, run the java class you have created. After that, several tables should be created in you database.
+
 **2º Option: Using java code**
 
 Create a new java class and use the code below:
