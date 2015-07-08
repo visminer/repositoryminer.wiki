@@ -6,7 +6,7 @@ Select one option to use VisMiner:
 ### Set up
 
 * See [Prerequisites](https://github.com/visminer/Visminer/wiki/Prerequisites) to check if you have the necessary.
-* Create a Java project and include all downloaded files as dependencies.
+* Create a Java project and include all downloaded jar files as dependencies. Since VisMiner Dependencies are packed, unpack them add the jar files to your project.
 * Create a database. In the example, we use a database called "visminer".
 * Add the jdbc driver to your selected database as dependency on your Java project.
 
