@@ -10,7 +10,7 @@ Select one option to use VisMiner:
 * Create a database. In the example, we use a database called "visminer".
 * Add the jdbc driver to your selected database.
 
-### How to configure database access
+### How to configure the database access
 
 In this example, we will configure a MySQL database access. Obs. Check the respective values of `driver` and `url`  fields for others databases.
 
