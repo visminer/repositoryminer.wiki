@@ -62,7 +62,7 @@ Create a new java class and use the code below:
 10 }
 ```
 
-Fields like driver and password are self explanatory, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
+Fields like `driver` and `password` are self explanatory, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
 
 The method `visminer.setDBConfig` should be called just one time when your application is running, VisMiner will maintain in memory the informations and will manage database connections.
 
