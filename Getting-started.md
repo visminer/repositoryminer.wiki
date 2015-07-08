@@ -32,10 +32,12 @@ Change the `user` and `password` fields according to your credentials.
 Create a new java class and use this code:
 
 ```java
-1 public static void main(String[] args) {
-2     VisMiner visminer = new VisMiner();
-3     visminer.setDBConfig("config.properties");
-4 }
+1 import br.edu.ufba.softvis.visminer.main.VisMiner;
+2
+3 public static void main(String[] args) {
+4     VisMiner visminer = new VisMiner();
+5     visminer.setDBConfig("config.properties");
+6 }
 ```
 
 As parameter of `visminer.setDBConfig` we need to pass the path of the properties file we create early.
