@@ -66,13 +66,13 @@ Create a new java class and use the code below:
 14 }
 ```
 
-Fields like `driver` and `password` are self explanatory, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" to understand better some fields.
+Fields like `driver` and `password` are self explanatory, but check in [Miscellaneous](https://github.com/visminer/Visminer/wiki/Miscellaneous) "Database configuration" if you need more information.
 
 The method `visminer.setDBConfig` should be called just once, while your application is running. VisMiner will keep in memory the information and will manage database connections.
 
 To verify if VisMiner is working properly, run the java class you have created. After that, several tables should be created in you database.
 
-### How to analyze a repository
+### How to analyse a repository
 
 Create Java class and use the code below:
 
