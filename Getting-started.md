@@ -1,7 +1,7 @@
 Select one option to use VisMiner:
 
 * Download the [VisMiner API](https://drive.google.com/open?id=0B3ZpukPc9iTVc2QzNVZmRkpyWDg&authuser=0) and the [VisMiner Dependencies](https://drive.google.com/open?id=0B3ZpukPc9iTVWlFzQXpFeV9NS2c&authuser=0)
-* Download the project and include as dependency ([Eclipse tutorial](http://codyburleson.com/2013/05/21/automatically-build-and-include-one-eclipse-project-into-another/))
+* Download the [project](https://github.com/visminer/Visminer) and include it as dependency of your project. ([See here how to do this in Eclipse](http://codyburleson.com/2013/05/21/automatically-build-and-include-one-eclipse-project-into-another/))
 
 ### Set up
 
