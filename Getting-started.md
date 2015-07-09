@@ -77,25 +77,35 @@ To verify if VisMiner is working properly, run the java class you have created. 
 Create Java class and use the code below:
 
 ```java
-1  public static void main(String[] args) {
-2     VisMiner visminer = new VisMiner();
-3     visminer.setDBConfig("config.properties");
-4		
-5     Repository repository = new Repository();
-6     repository.setDescription("VisMiner Repository");
-7     repository.setName("visminer");
-8     repository.setPath("/home/dev/git/Visminer");
-9     repository.setRemoteUrl("https://github.com/visminer/Visminer");
-10    repository.setServiceType(WebRepositoryType.GITHUB);
-11    repository.setType(RepositoryType.GIT);
-12
-13    List<MetricUid> metrics = new ArrayList<MetricUid>();
-14    metrics.add(MetricUid.EXAMPLE);
-15
-16    visminer.persistRepository(repository, metrics);
-17 }
+1  import java.util.ArrayList;
+2  import java.util.List;
+3
+4  import br.edu.ufba.softvis.visminer.constant.RepositoryType;
+5  import br.edu.ufba.softvis.visminer.constant.WebRepositoryType;
+6  import br.edu.ufba.softvis.visminer.main.VisMiner;
+7  import br.edu.ufba.softvis.visminer.model.business.Repository;
+8  import br.edu.ufba.softvis.visminer.constant.MetricUid;
+9
+10  public static void main(String[] args) {
+11  
+12     VisMiner visminer = new VisMiner();
+13     visminer.setDBConfig("config.properties");
+14		
+15     Repository repository = new Repository();
+16     repository.setDescription("VisMiner Repository");
+17     repository.setName("visminer");
+18     repository.setPath("/home/dev/git/Visminer");
+19     repository.setRemoteUrl("https://github.com/visminer/Visminer");
+20     repository.setServiceType(WebRepositoryType.GITHUB);
+21     repository.setType(RepositoryType.GIT);
+22
+23     List<MetricUid> metrics = new ArrayList<MetricUid>();
+24     metrics.add(MetricUid.EXAMPLE);
+25
+26     visminer.persistRepository(repository, metrics);
+27 }
 ```
-
+=>  from this point on, UNDER REVIEW.....
 The analysis consists in extract information about repository, like committers and their commits, committed files in each commit and so on.
 
 Between lines 5 and 11 we are setting the repository information. All the lines are very clear, but let's look some points. In line 11 we tell what is the revision control system and in line 10 we set the web-based repository hosting service. The lines 9 and 10 are optional.
