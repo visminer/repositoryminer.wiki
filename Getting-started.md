@@ -96,13 +96,13 @@ Create Java class and use the code below:
 17 }
 ```
 
-The analysis consists in extract informations about repository, like committers and their commits, commited files in each commit and other various informations.
+The analysis consists in extract information about repository, like committers and their commits, committed files in each commit and so on.
 
 Between lines 5 and 11 we are setting the repository information. All the lines are very clear, but let's look some points. In line 11 we tell what is the revision control system and in line 10 we set the web-based repository hosting service. The lines 9 and 10 are optional.
 
-In line 13 and 14 we configure which metrics we want to calculate. And in line 16 we start the repository analysis, if you want analyze the repository without calculating any metric just pass the second parameter of `visminer.persistRepository` as `null`.
+In line 13 and 14 we configure which metrics we want to calculate. And in line 16 we start the repository analysis, if you want to analyse the repository without calculating any metric just pass the second parameter of `visminer.persistRepository` as `null`.
 
-### How to update a analyzed repository
+### How to update a analysed repository
 
 Create a java class and use the code below:
 
