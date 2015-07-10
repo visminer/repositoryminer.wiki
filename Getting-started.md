@@ -70,7 +70,7 @@ Fields like `driver` and `password` are self explanatory, but check in [Miscella
 
 The method `visminer.setDBConfig` should be called just once, while your application is running. VisMiner will keep in memory the information and will manage database connections.
 
-To verify if VisMiner is working properly, run the java class you have created. After that, several tables should be created in you database.
+The class `Repository` and all the others classes that represent repository elements, like commits, committers, issues and others have to be imported from the package `br.edu.ufba.softvis.visminer.model.business`.
 
 ### How to analyse a repository
 
