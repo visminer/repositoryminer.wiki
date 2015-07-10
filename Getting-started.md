@@ -70,8 +70,6 @@ Fields like `driver` and `password` are self explanatory, but check in [Miscella
 
 The method `visminer.setDBConfig` should be called just once, while your application is running. VisMiner will keep in memory the information and will manage database connections.
 
-The class `Repository` and all the others classes that represent repository elements, like commits, committers, issues and others have to be imported from the package `br.edu.ufba.softvis.visminer.model.business`.
-
 ### How to analyse a repository
 
 Create Java class and use the code below:
@@ -106,6 +104,8 @@ Create Java class and use the code below:
 27 }
 ```
 =>  from this point on, UNDER REVIEW.....
+`Repository` class and all the others classes that represent repository elements, like commits, committers, issues and others have to be imported from the package `br.edu.ufba.softvis.visminer.model.business`.
+
 The analysis consists in extract information about repository, like committers and their commits, committed files in each commit and so on.
 
 Between lines 5 and 11 we are setting the repository information. All the lines are very clear, but let's look some points. In line 11 we tell what is the revision control system and in line 10 we set the web-based repository hosting service. The lines 9 and 10 are optional.
