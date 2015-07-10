@@ -104,6 +104,7 @@ Create Java class and use the code below:
 27 }
 ```
 =>  from this point on, UNDER REVIEW.....
+
 `Repository` class and all the others classes that represent repository elements, like commits, committers, issues and others have to be imported from the package `br.edu.ufba.softvis.visminer.model.business`.
 
 The analysis consists in extract information about repository, like committers and their commits, committed files in each commit and so on.
