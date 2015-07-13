@@ -93,9 +93,9 @@ Create Java class and use the code below:
 16     repository.setDescription("VisMiner Repository");
 17     repository.setName("visminer");
 18     repository.setPath("/home/dev/git/Visminer");
-19     repository.setRemoteUrl("https://github.com/visminer/Visminer");
-20     repository.setServiceType(WebRepositoryType.GITHUB);
-21     repository.setType(RepositoryType.GIT);
+19     repository.setType(RepositoryType.GIT);
+20     repository.setRemoteUrl("https://github.com/visminer/Visminer");
+21     repository.setServiceType(WebRepositoryType.GITHUB);
 22
 23     List<MetricUid> metrics = new ArrayList<MetricUid>();
 24     metrics.add(MetricUid.EXAMPLE);
@@ -103,15 +103,16 @@ Create Java class and use the code below:
 26     visminer.persistRepository(repository, metrics);
 27 }
 ```
-=>  from this point on, UNDER REVIEW.....
 
 `Repository` class and all the others classes that represent repository elements, like commits, committers, issues and others have to be imported from the package `br.edu.ufba.softvis.visminer.model.business`.
 
 The analysis consists in extract information about repository, like committers and their commits, committed files in each commit and so on.
 
-Between lines 5 and 11 we are setting the repository information. All the lines are very clear, but let's look some points. In line 11 we tell what is the revision control system and in line 10 we set the web-based repository hosting service. The lines 9 and 10 are optional.
+Lines 15 to 21 set the repository information. Line 18 tells what is the revision control system. Line 20 and 21 set the web-based repository hosting service. Both are optional.
 
-In line 13 and 14 we configure which metrics we want to calculate. And in line 16 we start the repository analysis, if you want to analyse the repository without calculating any metric just pass the second parameter of `visminer.persistRepository` as `null`.
+In line 23 and 24 we configure which metrics we want to calculate. "EXAMPLE" should be changed to one of the available VisMiner metrics. 
+
+Line 26 starts the repository analysis. If you want to analyse the repository without calculating any metric just pass the second parameter of `visminer.persistRepository` as `null`.
 
 ### How to update a analysed repository
 
