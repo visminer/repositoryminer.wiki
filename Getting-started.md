@@ -96,21 +96,22 @@ Create Java class and use the code below:
 19     repository.setType(RepositoryType.GIT);
 20     repository.setRemoteUrl("https://github.com/visminer/Visminer");
 21     repository.setServiceType(WebRepositoryType.GITHUB);
-22
-23     List<MetricUid> metrics = new ArrayList<MetricUid>();
-24     metrics.add(MetricUid.EXAMPLE);
-25
-26     visminer.persistRepository(repository, metrics);
-27 }
+22     repository.setCharset("UTF-8");
+23
+24     List<MetricUid> metrics = new ArrayList<MetricUid>();
+25     metrics.add(MetricUid.EXAMPLE);
+26
+27     visminer.persistRepository(repository, metrics);
+28 }
 ```
 
 `Repository` class and all the others classes that represent repository elements, like commits, committers, issues and others have to be imported from the package `br.edu.ufba.softvis.visminer.model.business`.
 
 The analysis consists in extract information about repository, like committers and their commits, committed files in each commit and so on.
 
-Lines 15 to 21 set the repository information. Line 18 tells what is the revision control system. Line 20 and 21 set the web-based repository hosting service. Both are optional.
+Lines 15 to 22 set the repository information. Line 18 tells what is the revision control system. Line 20 and 21 set the web-based repository hosting service. Lines 20 and 21 are optional.
 
-In line 23 and 24 we configure which metrics we want to calculate. "EXAMPLE" should be changed to one of the available VisMiner metrics. 
+In line 24 and 25 we configure which metrics we want to calculate. "EXAMPLE" should be changed to one of the available VisMiner metrics. 
 
 Line 26 starts the repository analysis. If you want to analyse the repository without calculating any metric just pass the second parameter of `visminer.persistRepository` as `null`.
 
