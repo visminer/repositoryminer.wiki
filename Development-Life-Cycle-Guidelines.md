@@ -1,0 +1,23 @@
+This wikipage is intended to provide guidelines on how to adequately proceed with implementing modules for Visminer Dashboard.
+
+Once you have decided to engage in developing, please, make sure that:
+
+1. You have forked the "master" branch into a temporary working branch. You may name the new branch as to give a proper hint on the general purpose of your implementation, _e.g._, addition_of_treemap_visualization, refactoring_of_treemap_visualization, addition_of_menuitens_to_sidebar;
+
+2. Once you get your coding done, you will run testing steps to guarantee that requirements of functionality (does your implementation fulfills its intended purpose?) and quality (does your implementation causes other modules/functionalities to crash?) are met;  
+
+3. After running all tests, you will require a pull-request to merge the resulting code with the "master" branch. One important step is to provide a very detailed description of your implementation, so that code peer reviewers can be fully instructed about what you have done. You will **NEVER** push code to "master" branch directly;
+
+4. Even if you have been given rights to merge pulls, you will invite a reviewer to evaluate your implementation, _i.e._, do **NOT** merge your own pulls. A code reviewer will lay fresh eyes on your code and possibly spot flaws and propose improvements; 
+
+5. Once the reviewer has provided his feedback by either accepting or rejecting your pull, you will close both your branch and pull-request;
+
+6. If the pull is accepted, either you or the reviewer can merge the branch;
+
+7. You will send a message to the members of Visminer Group (visminer@googlegroups.com) to inform about the additions/modifications implemented by you.
+
+We also would like to state that:
+
+1. A richly detailed log about the rejection/acceptance of the pull must be provided for historical purpose. GITHUB enables the addition of follow-ups to pull-requests;
+
+2. Partial rejection/acceptance may occur and logs must be added as well to inform the parts that were rejected/accepted. The same branch can be reused to implement modifications prior to reissuing the pull-request.
