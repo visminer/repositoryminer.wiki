@@ -12,12 +12,21 @@ Once you have decided to engage in developing, please, make sure that:
 
 5. Once the reviewer has provided his feedback by either accepting or rejecting your pull, you will close both your branch and pull-request;
 
-6. If the pull is accepted, either you or the reviewer can merge the branch;
+6. If the pull is accepted, either you or the reviewer will merge the branch;
 
 7. You will send a message to the members of Visminer Group (visminer@googlegroups.com) to inform about the additions/modifications implemented by you.
+
+If your intention is to contribute to Visminer Dashboard, please, make sure that:
+
+1. You will avoid modifying existing perspectives. Instead, you must create a new one to implement all functionalities and visualizations you desire;
+
+2. Once your pull-request is accepted and your code is merged, you will expect members of the group to deliberate about merging your perspective with other existing ones;
+
+3. If it is the case that your perspective can/must be merged, you will start a new pull-request cycle to implement the necessary adaptations.    
 
 We also would like to state that:
 
 1. A richly detailed log about the rejection/acceptance of the pull must be provided for historical purpose. GITHUB enables the addition of follow-ups to pull-requests;
 
-2. Partial rejection/acceptance may occur and logs must be added as well to inform the parts that were rejected/accepted. The same branch can be reused to implement modifications prior to reissuing the pull-request.
+2. Partial rejection/acceptance may occur and logs must be added as well to inform the parts that were rejected/accepted. The same branch can be reused to implement modifications prior to reissuing the pull-request;
+
