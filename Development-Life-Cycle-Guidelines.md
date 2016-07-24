@@ -20,7 +20,7 @@ If your intention is to contribute to Visminer Dashboard, plus to previous steps
 
 1. You will avoid modifying existing perspectives. Instead, you must create a new one to implement all functionalities and visualizations you desire;
 
-2. Once your pull-request is accepted and your code is merged, you will expect members of the group to deliberate about merging your perspective with other existing ones;
+2. Once your pull-request is accepted and your code is merged, you will expect members of the group to deliberate about the possibility of merging your perspective with other existing ones;
 
 3. If it is the case that your perspective can/must be merged, you will start a new pull-request cycle to implement the necessary adaptations.    
 
