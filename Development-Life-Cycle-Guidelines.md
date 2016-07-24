@@ -1,6 +1,6 @@
-This wikipage is intended to provide guidelines on how to adequately proceed with implementing modules for Visminer Dashboard.
+This wikipage is intended to provide guidelines on how to proceed with implementing modules for Repository Miner and Visminer Dashboard.
 
-Once you have decided to engage in developing, please, make sure that:
+Once you have decided to engage in development, please, make sure that:
 
 1. You have forked the "master" branch into a temporary working branch. You may name the new branch as to give a proper hint on the general purpose of your implementation, _e.g._, addition_of_godclass_detection,  addition_of_treemap_visualization_of_godclasses;
 
