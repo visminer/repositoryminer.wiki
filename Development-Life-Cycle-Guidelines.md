@@ -16,7 +16,7 @@ Once you have decided to engage in development, please, make sure that:
 
 7. You will send a message to the members of Visminer Group (visminer@googlegroups.com) to inform about the additions/modifications implemented by you.
 
-If your intention is to contribute to Visminer Dashboard, please, make sure that:
+If your intention is to contribute to Visminer Dashboard, plus to previous steps, please, make sure that:
 
 1. You will avoid modifying existing perspectives. Instead, you must create a new one to implement all functionalities and visualizations you desire;
 
