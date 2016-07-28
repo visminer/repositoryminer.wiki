@@ -27,4 +27,6 @@ As you comment your code, please, make sure that:
 
 9. You will **NOT** use the `@version` macro. We will preferably control code versioning using GITHUB's tagging tools;
 
-10. You will use the `@see` macro to link classes/methods to their extended/implemented/overriden versions, provided that the comments in the supper class/method suffice to the understanding of the rewritten class/method.
+10. You will use the `@see` macro to link classes/methods to their extended/implemented/overriden versions, provided that the comments in the supper class/method suffice to the understanding of the rewritten class/method;
+
+11. You will **NOT** comment getter/setter methods unless they play vital roles within the context of a given class/method.   
