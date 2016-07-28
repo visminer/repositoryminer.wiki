@@ -19,7 +19,7 @@ As you comment your code, please, make sure that:
 
     In this case, the comment line will be linked to the method, setProgressListener, located in the       RepositoryMiner class. After JavaDoc is generated a URI link will be available to allow navigation to the targeted method.  
 
-6. You wil **NOT** use the @author macro, since we target for collaborative coding and in spite of being you the actual author of a specific 
+6. You wil **NOT** use the @author macro. Since we want to encourage collaborative development, several developers are expected to modify projects artifacts. It doesn't make sense to point only one author out for any  specific code unity; 
 
 
 
