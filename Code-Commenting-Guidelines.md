@@ -19,10 +19,12 @@ As you comment your code, please, make sure that:
 
     In this case, the comment line will be linked to the method, setProgressListener, located in the       RepositoryMiner class. After JavaDoc is generated a URI link will be made available to allow navigation to the targeted method.  
 
-6. You will **NOT** use the `@author` macro. Since we encourage collaborative development, several developers are expected to modify your code after you have created it. As collaborative coding escalates It will not make sense to point out only one developer as the author of any particular code artifact; 
+6. You will **NOT** use the `@author` macro. Since we encourage collaborative development, several developers are expected to modify your code after you have created it. As collaborative coding escalates It will not make sense to point out only one developer as the author of particular code artifacts; 
 
-7. You will provide a `@since` macro if you are sure about the date that a certain artifact was created. However, this is not mandatory;
+7. You will provide a `@since` macro if you are sure about the date that a certain artifact was created. The use of the `@since` macro is **NOT** mandatory;
 
-8. You will **NOT** use the `@version` macro. We will preferably control code versions using GITHUB's tagging tools;
+8. You will write datetimes in north-american format: yyyy-MM-dd hh:mm:ss. That is the case, for instance, with any datetime following the `@since` macro;
 
+9. You will **NOT** use the `@version` macro. We will preferably control code versioning using GITHUB's tagging tools;
 
+10. You will use the `@see` macro to link classes/methods to their extended/implemented/overriden versions, provided that the comments in the supper class/method suffice to the understanding of the rewritten class/method.
