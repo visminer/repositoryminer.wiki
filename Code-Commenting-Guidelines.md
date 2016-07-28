@@ -6,6 +6,10 @@ As you comment your code, please, make sure that:
 
 2. Your comments will be thorough on "**WHY**" you have created a particular code. This meaning, you will **NOT** just simply provide a textual explanation/representation of "**HOW**" your code works;
 
+3. You are going to use the **<h1></h1>** tags to enclose a general description of the purpose of the class. Here's an example:
+
+   ` <h1>IProgressListener is a mining progress monitoring interface</h1>`
+
 5. When needed you will link parts of a comment to other code unities. This can be done by using the @link macro. Here's an example:
 
     `Listeners can be injected through {@link `
