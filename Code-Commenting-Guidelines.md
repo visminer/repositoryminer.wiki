@@ -29,4 +29,11 @@ As you comment your code, please, make sure that:
 
 10. You will use the `@see` macro to link classes/methods to their extended/implemented/overriden versions, provided that the comments in the supper class/method suffice to the understanding of the rewritten class/method;
 
-11. You will **NOT** comment getter/setter methods unless they play vital roles within the context of a given class/method.   
+11. You will use the <ul><li><li></ul> tags to add lists (and items) to your comments. For instance:
+
+`<ul>`
+`<li>Mandatory parameters -> project's path...`
+`<li>Optional parameters -> lists of...`
+`</ul>`
+
+12. You will **NOT** comment getter/setter methods unless they play vital roles within the context of a given class/method.   
