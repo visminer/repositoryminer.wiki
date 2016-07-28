@@ -8,10 +8,8 @@ As you comment your code, please, make sure that:
 
 3. When needed you will link parts of a comment to other code unities. This can be done by using the @link macro. Here's an example:
 
-`/**`
-`* Listeners can be injected through {@link `
-`* org.repositoryminer.mining.RepositoryMiner#setProgressListener(IProgressListener)}`
-`*/`
+`Listeners can be injected through {@link `
+`org.repositoryminer.mining.RepositoryMiner#setProgressListener(IProgressListener)}`
 
 4. You wil **NOT** use the @author macro, since we target for collaborative coding and in spite of being you the actual author of a specific 
 
