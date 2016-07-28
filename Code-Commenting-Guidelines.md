@@ -17,7 +17,7 @@ As you comment your code, please, make sure that:
     `Listeners can be injected through {@link `
     `org.repositoryminer.mining.RepositoryMiner#setProgressListener(IProgressListener)}`
 
-In this case, the comment line will be linked to the method, setProgressListener, located in the RepositoryMiner class. After JavaDoc is generated a URI link will be available to allow navigation to the targeted method.  
+    In this case, the comment line will be linked to the method, setProgressListener, located in the       RepositoryMiner class. After JavaDoc is generated a URI link will be available to allow navigation to the targeted method.  
 
 6. You wil **NOT** use the @author macro, since we target for collaborative coding and in spite of being you the actual author of a specific 
 
