@@ -4,4 +4,16 @@ As you comment your code, please, make sure that:
 
 1. You will comment your code in english;
 
-2. Your comments will be thorough on "**WHY**" you have created a particular code. This meaning, you will **NOT** just simply provide a textual explanation of "**HOW**" your code works
+2. Your comments will be thorough on "**WHY**" you have created a particular code. This meaning, you will **NOT** just simply provide a textual explanation/representation of "**HOW**" your code works;
+
+3. When needed you will link parts of a comment to other code unities. This can be done by using the @link macro. Here's an example:
+
+/**
+ * Listeners can be injected through
+ * {@link org.repositoryminer.mining.RepositoryMiner#setProgressListener(IProgressListener)}
+ */
+
+
+
+
+
