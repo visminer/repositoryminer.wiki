@@ -32,4 +32,4 @@ We also would like to state that:
 
 2. Partial rejection/acceptance may occur and logs must be added as well to inform the parts that were rejected/accepted. The same branch can be reused to implement modifications prior to reissuing pull-requests;
 
-3. You may push code directly to master if it is the case that a major bug is found and it prevents RM and VD from functioning. However, you will inform the members of the group about your decision. It is mandatory that such situations must be avoided to favor a proper release candidate cycle. 
+3. You may push code directly to master if it is the case that a major bug is found and it prevents RM and VD from functioning. However, It is mandatory to avoid such situations to favor release candidate cycles if only minor bugs are found. If any, you will inform the members of the group about your decision.   
