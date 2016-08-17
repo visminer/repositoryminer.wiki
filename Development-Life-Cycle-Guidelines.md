@@ -1,8 +1,12 @@
-This wikipage is intended to provide guidelines on how to proceed with implementing modules for Repository Miner and Visminer Dashboard.
+This wikipage is intended to provide guidelines on how to proceed with implementing modules for Repository Miner  (RM) and Visminer Dashboard (VD).
 
 Once you have decided to engage in development, please, make sure that:
 
-1. You have forked the "master" branch into a temporary working branch. You may name the new branch as to give a  hint on the general purpose of your implementation, _e.g._, addition_of_godclass_detection,  addition_of_treemap_visualization_of_godclasses;
+1. You have forked the "master" branch into a release candidate branch. You must name the new branch as to inform the new version number of the release, _e.g._, visminer_v1_0_0, visminer_v1_1_1, etc. The "vX_Y_Z" format corresponds to MAJOR_MINOR_PATCH:
+
+* MAJOR version number changes whenever there is some significant change, _e.g._, a large change to a software package.
+* MINOR version number changes when a new minor feature is introduced.
+* PATCH version number changes when a new build of the software is released to correct small bugs.
 
 2. Once you get your coding done, you will run testing steps to guarantee that requirements of functionality (does your implementation fulfills its intended purpose?) and quality (does your implementation causes other modules/functionalities to crash?) are met;  
 
@@ -26,4 +30,6 @@ We also would like to state that:
 
 1. A richly detailed log about the rejection/acceptance of candidate pulls must be provided for historical purpose. GITHUB enables the addition of follow-ups to pull-requests;
 
-2. Partial rejection/acceptance may occur and logs must be added as well to inform the parts that were rejected/accepted. The same branch can be reused to implement modifications prior to reissuing pull-requests.
+2. Partial rejection/acceptance may occur and logs must be added as well to inform the parts that were rejected/accepted. The same branch can be reused to implement modifications prior to reissuing pull-requests;
+
+3. You may push code directly to master if it is the case that a major bug is found and it prevents RM and VD from functioning. However, you will inform the members of the group about your decision. It is mandatory that such situations must be avoided to favor a proper release candidate cycle. 
