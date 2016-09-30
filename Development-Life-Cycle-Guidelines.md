@@ -18,7 +18,7 @@ Once you have decided to engage in development, please, make sure that:
 
 6. If the pull is accepted, either you or the reviewer will merge the branch;
 
-7. After merging your pull-request you will tag the master branch under the same version number originated by the execution of step #1. By doing so we will be able to keep full track of milestone/issues + version entries;
+7. After merging your pull-request you will tag the master branch using the same version number originated in step #1. By doing so we will be able to keep full track of milestone/issues + version relationships;
 
 8. You will send a message to members of Visminer Group (visminer@googlegroups.com) to inform about the additions/modifications implemented by you.
 
