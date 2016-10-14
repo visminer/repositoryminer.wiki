@@ -1,4 +1,4 @@
-This wikipage has the purpose of laying down the ground rules for providing code commenting to Repository Miner and Visminer projects.
+This wikipage has the purpose of laying down the rules for code-commenting.
 
 As you comment your code, please, make sure that:
 
