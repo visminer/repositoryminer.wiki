@@ -4,7 +4,7 @@ As you comment your code, please, make sure that:
 
 1. You will comment your code in english. Comments must be thorough, as to provide detailed information about what you have done. We aim at enabling collaborative work, so richly descriptive comments about your work is highly welcomed;
 
-2. You are going to use the `<h1></h1>` tags to enclose a general description of the purpose of the class. The description will be your top comment line. Here's an example:
+2. You are going to use the `<h1></h1>` tags to enclose a general description on the purpose of the class. The description will be your top comment line. Here's an example:
 
    ` <h1>IProgressListener is a mining progress monitoring interface</h1>`
 
