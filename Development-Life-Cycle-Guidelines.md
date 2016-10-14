@@ -1,4 +1,4 @@
-This wikipage is intended to provide guidelines on how to proceed with implementing modules for Repository Miner  (RM) and Visminer Dashboard (VD).
+This wikipage is intended to provide guidelines on how to proceed with implementing modules for Repository Miner  (RM) and Visminer (VM).
 
 Once you have decided to engage in development, please, make sure that:
 
@@ -22,7 +22,7 @@ Once you have decided to engage in development, please, make sure that:
 
 8. You will send a message to members of Visminer Group (visminer@googlegroups.com) to inform about the additions/modifications implemented by you.
 
-If your intention is to contribute to Visminer Dashboard, plus to previous steps, please, make sure that:
+If your intention is to contribute to Visminer, plus to previous steps, please, make sure that:
 
 1. You will avoid modifying existing perspectives. Instead, you must create a new one to implement all functionalities and visualizations you desire;
 
