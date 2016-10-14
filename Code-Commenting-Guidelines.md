@@ -33,4 +33,4 @@ As you comment your code, please, make sure that:
 
     `<ul><li>Mandatory parameters...<li>Optional parameters...</ul>`
 
-12. You will **NOT** comment getter/setter methods unless they play vital roles within the context of a given class/method.   
+12. It is **NOT** necessary to comment getter/setter methods.   
