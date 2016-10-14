@@ -19,7 +19,7 @@ As you comment your code, please, make sure that:
 
     In this case, the comment line will be linked to the method, setProgressListener, located in the       RepositoryMiner class. After JavaDoc is generated a URI link will be made available to allow navigation to the targeted method.  
 
-6. You will **NOT** use the `@author` macro. Since we encourage collaborative development, several developers are expected to modify your code after you have created it. As collaborative coding escalates It will not make sense to point out only one developer as the author of particular code artifacts; 
+6. You will **NOT** use the `@author` macro. Since we encourage collaborative development, several developers are expected to modify your code after you have created it. As collaborative coding escalates It will not make sense to point out only one developer as the author of code artifacts; 
 
 7. You will provide a `@since` macro if you are sure about the date that a certain artifact was created. The use of the `@since` macro is **NOT** mandatory;
 
