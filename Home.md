@@ -8,8 +8,6 @@ RepositoryMiner is a Java framework that help developers and researchers to mini
 
 In construction ;)
 
-## For Developers
-
 # History
 
 # Authors
