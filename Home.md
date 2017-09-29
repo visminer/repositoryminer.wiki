@@ -6,7 +6,13 @@ RepositoryMiner is a Java framework that help developers and researchers to mini
 
 # Manuals
 
-In construction ;)
+### Getting started
+### How to contribute
+* How to add a new metric?
+* How to add a new code smell?
+* How to add support to a programming language?
+* How to add support to a SCM?
+
 
 # History
 
