@@ -1,7 +1,19 @@
-Welcome to the Visminer wiki!
+Welcome to the RepositoryMiner Wiki!
 
-<h2>WORK IN PROGRESS</h2>
+# What is RepositoryMiner?
 
-<b>
-Does not use this page for while, a lot of changes are being made in the documentation. ;)
-</b>
+RepositoryMiner is a Java framework that help developers and researchers to mining software repositories. With RepositoryMiner, you can easily extract informations from a SCM (e.g. Git), such as commits, developers, modifications, source code, and software metrics. All the informations extracted are stored in the MongoDB for futher analysis/mining over these data.
+
+# Manuals
+
+In construction ;)
+
+## For Developers
+
+# History
+
+# Authors
+
+# License
+
+This software is licensed under the Apache 2.0 License.
