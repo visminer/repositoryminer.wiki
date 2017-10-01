@@ -15,8 +15,8 @@ Git and Gradle are not mandatory if the IDE you are using already has support fo
 
 Before make a fork or a pull request check these important links below:
 
-* [Code Commenting Guidelines] (https://github.com/visminer/RepositoryMiner/wiki/Code-Commenting-Guidelines)
-* [Development Life Cycle Guidelines] (https://github.com/visminer/RepositoryMiner/wiki/Development-Life-Cycle-Guidelines)
+* [Code Commenting Guidelines](https://github.com/visminer/RepositoryMiner/wiki/Code-Commenting-Guidelines)
+* [Development Life Cycle Guidelines](https://github.com/visminer/RepositoryMiner/wiki/Development-Life-Cycle-Guidelines)
 
 ## Start Coding
 
