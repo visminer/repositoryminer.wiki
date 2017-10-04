@@ -6,8 +6,6 @@ RepositoryMiner is a Java framework that help developers and researchers to mini
 
 # Manuals
 
-# History
-
 # Authors
 
 * Felipe Gustavo (@felipegustavo), is the current maintainer and is the one to be blamed.
