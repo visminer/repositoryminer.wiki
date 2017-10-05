@@ -42,4 +42,4 @@ public class AMW implements IMetric {
 }
 ```
 
-Let's explain the example above. First we need to implement the `IMetric` interface, this interface defines how you must implement your metric. In the method `getId()` you must return the metric identifier registered in `MetricID` before. In the method `getRequiredMetrics` you must return an array with all the metrics that your metric needs, for example, the WMC uses the metrics CYCLO and NOM
+Let's explain the example above. First we need to implement the `IMetric` interface, this interface defines how you must implement your metric. In the method `getId()` you must return the metric identifier registered in `MetricID` before. In the method `getRequiredMetrics` you must return an array with all the metrics that your metric needs, for example, the WMC uses the needs CYCLO (MacCabe's Cyclomatic Complexity) and NOM (Number of Methods). If the metric does not need others to be calculated then this method should returns `null`or an empty array. In the method `calculate(AST ast)` is where you should implement the metric.
