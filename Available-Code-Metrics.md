@@ -13,7 +13,7 @@ Here you will find informations about the code metrics that are currently suppor
 |NOA - Number of Attributes|Number of attributes of a class. [2]|CLass|Integer|
 |NOAM - Number of Accessor Methods|The number of accessor (getter and setter) methods of a class. [1]|Metod|Integer|
 |NOAV - Number of Accessed Variables|The total number of variables accessed directly from the measured operation. Variables include parameters, local variables, but also instance variables and global variables. [1]|Method|Integer|
-|NOM - Number of Methods|Number of methods of a class. [1]|Class|Integer|
+|NOM - Number of Methods|Number of methods of a class. [1]|File and Class|Integer|
 |NOPA - Number of Public Attributes|The number of public attributes of a class. [1]|Class|Integer|
 |NProtM - Number of Protected Members|The number of protected methods and attributes of a class. [1]|Class|Integer|
 |PAR - Number of Parameters|Number of parameters of a method. [3]|Method|Integer|
