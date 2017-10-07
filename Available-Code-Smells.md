@@ -13,7 +13,7 @@ Here you will find informations about the code smalls that are currently support
 
 **Description:** It refers to methods that tend to center the functionality of the class, just as a God Class tends to centralize the functionality of a subsystem or the entire system. The main characteristics of these methods are: many conditional branches, uses many variables and are long [1].
 
-**Detection:** MLOC > 65 && CYCLO > 7 && MAXNESTING >= 5 && NOAV > 8.
+**Detection:** LOC > 65 && CYCLO > 7 && MAXNESTING >= 5 && NOAV > 8.
 
 **Applies To:** Methods.
 
