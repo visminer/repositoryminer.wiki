@@ -4,14 +4,14 @@ Here you will find informations about the code metrics that are currently suppor
 |:------:|:---:|:------:|:------:|
 |AMW - Average Method Weight|The average static complexity of all methods in a class. McCabe’s cyclomatic number is used to quantify the method’s complexity [1].|Classes|Float*|
 |ATFD - Access To Foreign Data|The number of attributes from unrelated classes that are accessed directly or by invoking accessor methods [1].|Classes and Methods|Integer|
-|CYCLO - McCabe’s Cyclomatic Number|he number of linearly-independent paths through an operation [1].|Method|Integer|
+|CYCLO - McCabe’s Cyclomatic Number|he number of linearly-independent paths through an operation [1].|Methods|Integer|
 |FDP - Foreign Data Providers|The number of classes in which the attributes accessed — in conformity with the ATFD metric — are defined [1].|Methods|Integer|
 |LAA - Locality of Attribute Accesses|The number of attributes from the method’s definition class, divided by the total number of variables accessed (including attributes used via accessor methods, see ATFD), whereby the number of local attributes accessed is computed in conformity with the LAA specifications [1].|Methods|Float*|
 |LOC - Lines of Code|The number of lines of code of an operation, including blank lines and comment [1].|Files, Classes and Methods|Integer|
-|LVAR - Local Variables|Number of local variables of a method.|Method|Integer|
+|LVAR - Local Variables|Number of local variables of a method.|Methods|Integer|
 |MAXNESTING - Maximum Nesting Level|The maximum nesting level of control structures within an operation [1].|Methods|Integer|
 |NOA - Number of Attributes|Number of attributes of a class [2].|Classes|Integer|
-|NOAM - Number of Accessor Methods|The number of accessor (getter and setter) methods of a class [1].|Metods|Integer|
+|NOAM - Number of Accessor Methods|The number of accessor (getter and setter) methods of a class [1].|Methods|Integer|
 |NOAV - Number of Accessed Variables|The total number of variables accessed directly from the measured operation. Variables include parameters, local variables, but also instance variables and global variables [1].|Methods|Integer|
 |NOM - Number of Methods|Number of methods of a class [1].|Classes|Integer|
 |NOPA - Number of Public Attributes|The number of public attributes of a class [1].|Classes|Integer|
