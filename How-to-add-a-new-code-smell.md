@@ -1,6 +1,6 @@
 First of all, we recommend that the new code smells should be added in the **rm-core** project at package `org.repositoryminer.codesmell`. In this example we will implement the code smell Brain Class.
 
-The first thing to do is to register your code smell id in the enum `org.repositoryminer.codesmell.CodeSmellID` and remeber that the code smell id should be unique. Below follows an example.
+The first thing to do is to register your code smell identifier in the enum `org.repositoryminer.codesmell.CodeSmellID`. Below follows an example.
 
 ```java
 public enum CodeSmellID { BRAIN_CLASS, BRAIN_METHOD; }
@@ -10,7 +10,6 @@ After created an identifier for our code smell we need to implement it. We recom
 
 ```java
 public class BrainClass implements ICodeSmell {
-
   private static final MetricID[] REQUIRED_METRICS = { MetricID.WMC, MetricID.TCC, MetricID.LOC };
   private static final CodeSmellID[] REQUIRED_CODESMELLS = { CodeSmellID.BRAIN_METHOD };
 

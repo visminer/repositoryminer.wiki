@@ -1,6 +1,6 @@
 First of all, we recommend that the new metrics should be added in the **rm-core** project at package `org.repositoryminer.metric`. In this example we will implment the metric WMC (Weighted Methods per Class).
 
-The first thing to do is to register your metric id in the enum `org.repositoryminer.metric.MetricID` and remember that the metric id should be unique. Below follows an example.
+The first thing to do is to register your metric identifier in the enum `org.repositoryminer.metric.MetricID`. Below follows an example.
 
 ```java
 public enum MetricID { NOM, CYCLO, WMC; }
@@ -10,21 +10,20 @@ After created an identifier for our metric we need to implement it. We recommend
 
 ```java
 public class AMW implements IMetric {
-
   private static final MetricID[] REQUIRED_METRICS = {MetricID.WMC, MetricID.NOM};
 
   @Override
   public void calculate(AST ast) {
     for (AbstractType type : ast.getTypes()) {
-	  int wmc = (Integer) type.getMetrics().get(MetricID.WMC);
-	  int nom = (Integer) type.getMetrics().get(MetricID.NOM);
-	  type.getMetrics().put(MetricID.AMW, calculate(wmc, nom));
-	}
+	    int wmc = (Integer) type.getMetrics().get(MetricID.WMC);
+	    int nom = (Integer) type.getMetrics().get(MetricID.NOM);
+	    type.getMetrics().put(MetricID.AMW, calculate(wmc, nom));
+    }
   }
 
   public float calculate(int wmc, int nom) {
     if (nom == 0)
-	   return 0l;
+	    return 0l;
     return new BigDecimal(wmc * 1f / nom).setScale(2, BigDecimal.ROUND_HALF_UP).floatValue();
   }
 
@@ -37,7 +36,6 @@ public class AMW implements IMetric {
   public MetricID[] getRequiredMetrics() {
     return REQUIRED_METRICS;
   }
-
 }
 ```
 
