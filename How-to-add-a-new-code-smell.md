@@ -82,7 +82,7 @@ The elements that we allow you to save code smells has a set called `codeSmells`
 
 Other important point is, to ensure that metrics values and detected code smells will be in the AST you must return theses metrics and code smells identifiers in the methods `getRequiredMetrics` and `getRequiredCodeSmells`, respectively. To know more about the supprted metrics and code smells check the pages [Available Metrics](https://github.com/visminer/RepositoryMiner/wiki/Available-Code-Metrics) and [Available Code Smells](https://github.com/visminer/RepositoryMiner/wiki/Available-Code-Smells).
 
-After implment the code smell we need to add it to the code smell factory. Access the class `org.repositoryminer.codesmell.CodeSmellFactory`, then add the new code smell to the switch-case in the method `getCodeSmell(CodeSmellID id)`. Check the example below.
+For last, after implmented the code smell we need to add it to the code smell factory. Access the class `org.repositoryminer.codesmell.CodeSmellFactory`, then add the new code smell to the switch-case in the method `getCodeSmell(CodeSmellID id)`. Check the example below.
 
 
 ```java
@@ -96,5 +96,3 @@ public class CodeSmellFactory {
   }
 }
 ```
-
-That's all, after implement your code smell you can call it at RepositoryMiner class.

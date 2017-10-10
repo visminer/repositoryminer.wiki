@@ -47,7 +47,7 @@ In the method `calculate(AST ast)` is where you should implement the metric. The
 
 Other important point is, to ensure that the metrics values you need will be in the AST, you must return theses metrics identifers in `getRequiredMetrics()`. To know more about the supported metrics check the page [Available Metrics](https://github.com/visminer/RepositoryMiner/wiki/Available-Code-Metrics).
 
-After implment the metric we need to add it to the metric factory. Access the class `org.repositoryminer.metric.MetricFactory`, then add the new metric to the switch-case in the method `getMetric(MetricID id)`. Check the example below.
+For last, after implmented the metric we need to add it to the metric factory. Access the class `org.repositoryminer.metric.MetricFactory`, then add the new metric to the switch-case in the method `getMetric(MetricID id)`. Check the example below.
 
 ```java
 public class MetricFactory {
@@ -61,5 +61,3 @@ public class MetricFactory {
   }
 }
 ```
-
-That's all, after implement your metric you can call it at RepositoryMiner class.
