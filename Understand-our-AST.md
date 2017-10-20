@@ -1,0 +1,5 @@
+The AST - which stands for Abstract Syntax Tree - is a tree representation of the abstract syntactic structure of source code written in a programming language. Each node of the tree denotes a construct occurring in the source code. The syntax is "abstract" in not representing every detail appearing in the real syntax. For instance, grouping parentheses are implicit in the tree structure, and a syntactic construct like an if-condition-then expression may be denoted by means of a single node with three branches.
+
+We created a generic AST independent of any programming language. Therefore, any new language added will have a set of code metrics and other things already implemented. This approach beyond the reusability, this approach allowed the metrics and code smells to abstract the specificities of the programming language and its parsers, focusing only in what is important.
+
+In the AST we allow you to store metric values to **Files**, **Classes** and **Mehtods**. And for Code Smells we allow you to store the identifier of the detected Code Smells in **Classes** and **Methods**.
