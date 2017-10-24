@@ -10,7 +10,7 @@ RepositoryMiner is a Java framework that helps developers and researchers to min
 
 # Researchers
 
-* Thiago Souto Mendes (UFBA/IFBA) (PhD Student)
+* Thiago Souto Mendes (UFBA/IFBA) (PhD Candidate)
 * Luis P. Carvalho (UFBA/IFBA) (PhD Student)
 * Heron Sanches (UFBA) (Graduate Student)
 * David Pinho (APPLE/UFBA) 
