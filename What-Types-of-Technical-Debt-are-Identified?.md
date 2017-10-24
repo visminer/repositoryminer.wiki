@@ -11,3 +11,19 @@ Refers to debt that can be discovered by analyzing the source code and identifyi
 Refers to the problems found in the source code that can negatively affect the legibility of the code making it more difficult to maintain. Usually, this debt can be identified by examining the source code for issues related to bad coding practices [3].
 
 **Modules:** RM-Core and RM-FindBugs.
+
+### Dívida de arquitetura
+
+### Dívida de construção
+
+### Dívida de código
+
+### Dívida de defeito
+
+### Dívida de documentação
+
+### Dívida de projeto
+
+### Dívida de requisitos
+
+### Dívida de teste
