@@ -6,13 +6,14 @@ RepositoryMiner is a Java framework that helps developers and researchers to min
 
 # Main maintainer
 
-* Felipe Gustavo (@felipegustavo), is the current maintainer and is the one to be blamed.
+* Felipe Gustavo (@felipegustavo), is the current maintainer;
 
 # Researchers
 
 * Thiago Souto Mendes (UFBA/IFBA) (PhD Candidate)
 * Luis P. Carvalho (UFBA/IFBA) (PhD Student)
 * Heron Sanches (UFBA) (Graduate Student)
+* Felipe Gomes (UFBA) (Master's Student)
 * David Pinho (APPLE/UFBA) 
 * Renato Novais (IFBA) (Professor)
 * Rodrigo O. Spínola (UNIFACS) (Professor)
